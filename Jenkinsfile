@@ -12,7 +12,7 @@ pipeline {
         stage('Build & Execute Script') {
             steps {
                 echo 'Running text.py...'
-                bat '"C:\\Users\\chand\\AppData\\Local\\Programs\\Python\\Python313\\python.exe" text.py'
+                bat '"C:\\Users\\chand\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\python.exe" text.py'
             }
         }
 
@@ -26,10 +26,10 @@ pipeline {
 
     post {
         success {
-            echo 'SUCCESS: CI Pipeline completed successfully!'
+            echo 'SUCCESS: Pipeline completed successfully!'
         }
         failure {
-            echo 'FAILURE: Pipeline failed. Check build logs.'
+            echo 'FAILURE: Pipeline failed.'
         }
     }
 }
