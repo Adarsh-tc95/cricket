@@ -12,7 +12,7 @@ pipeline {
         stage('Build & Execute Script') {
             steps {
                 echo 'Running text.py...'
-                bat 'python text.py'
+                bat 'py -3 text.py'
             }
         }
 
